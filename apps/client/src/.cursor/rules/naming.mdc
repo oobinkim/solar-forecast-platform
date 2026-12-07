@@ -1,0 +1,9 @@
+---
+description: Pascal/camel/kebab/UPPER, 디렉터리 kebab
+globs: src/**/*
+alwaysApply: false
+---
+
+# Naming
+
+- PascalCase: 컴포넌트, 클래스. camelCase: 변수, 함수, 메서드, 스크립트. kebab-case: 디렉터리. UPPER_SNAKE: env, 상수. 매직 넘버 지양.

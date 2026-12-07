@@ -1,0 +1,32 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"        // 개발: SQLite (H2 대체)
+  // provider = "mysql"     // 운영: MySQL (실제 운영 시 변경)
+  url      = "file:./dev.db"
+}
+
+model SoUserInquiry {
+  soInquiryId      String   @id @default(cuid()) @map("so_inquiry_id")
+  soInquiryType    String   @map("so_inquiry_type")   // "SELF_CONSUMPTION" | "RE100" | "POWER_GEN" | "GOV_SUPPORT" | "ETC"
+  soBusinessName   String?  @map("so_business_name")
+  soUserName       String   @map("so_user_name")
+  soPassword       String   @map("so_password")
+  soUserPhone      String   @map("so_user_phone")
+  soUserEmail      String   @map("so_user_email")
+  soUserZipCode    String   @map("so_user_zip_code")
+  soUserAddress1   String   @map("so_user_address1")
+  soUserAddress2   String   @map("so_user_address2")
+  soInquiryContent String   @map("so_inquiry_content")
+  soCreatedAt      DateTime @default(now()) @map("so_created_at")
+  soUpdatedAt      DateTime @updatedAt @map("so_updated_at")
+
+  @@map("so_user_inquiry")
+  @@index([soCreatedAt])
+  @@index([soUserEmail])
+}

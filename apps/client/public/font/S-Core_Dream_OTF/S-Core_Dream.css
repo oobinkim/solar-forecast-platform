@@ -1,0 +1,55 @@
+/* 이 페이지에는 S-Core에서 제공한 에스코어 드림이 적용되어 있습니다. */
+
+@font-face {
+    font-family: 'S-Core';
+    font-weight: 100;
+    src: url('./SCDream1.woff') format('woff');
+}
+
+@font-face {
+    font-family: 'S-Core';
+    font-weight:200;
+    src: url('./SCDream2.woff') format('woff');
+}
+
+@font-face {
+    font-family: 'S-Core';
+    font-weight:300;
+    src: url('./SCDream3.woff') format('woff');
+}
+
+@font-face {
+    font-family: 'S-Core';
+    font-weight:400;
+    src: url('./SCDream4.woff') format('woff');
+}
+
+@font-face {
+    font-family: 'S-Core';
+    font-weight:500;
+    src: url('./SCDream5.woff') format('woff');
+}
+
+@font-face {
+    font-family: 'S-Core';
+    font-weight:600;
+    src: url('./SCDream6.woff') format('woff');
+}
+
+@font-face {
+    font-family: 'S-Core';
+    font-weight:700;
+    src: url('./SCDream7.woff') format('woff');
+}
+
+@font-face {
+    font-family: 'S-Core';
+    font-weight:800;
+    src: url('./SCDream8.woff') format('woff');
+}
+
+@font-face {
+    font-family: 'S-Core';
+    font-weight:900;
+    src: url('./SCDream9.woff') format('woff');
+}

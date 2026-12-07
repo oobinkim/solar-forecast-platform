@@ -1,0 +1,15 @@
+# 환경 변수 설정 참고 파일
+# 실제 사용 시에는 .env.local 파일로 복사하여 사용하세요
+
+# Database - 개발 환경 (H2/SQLite)
+DATABASE_URL="file:./dev.db"
+
+# Database - 운영 환경 (MySQL) - 실제 운영 시 주석 해제
+# DATABASE_URL="mysql://username:password@localhost:3306/solarteq_forcast?connection_limit=10"
+
+# External APIs
+SOLARTEQ_FORCAST_URL="http://localhost:8001"  # If Java backend still running for EFLH
+
+# Application
+NODE_ENV="development"
+PORT="8000"

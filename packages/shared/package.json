@@ -1,0 +1,26 @@
+{
+  "name": "@solar/shared",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsc --build",
+    "dev": "tsc --build --watch",
+    "lint": "eslint src"
+  },
+  "dependencies": {
+    "@solar/types": "workspace:*"
+  },
+  "devDependencies": {
+    "@solar/config": "workspace:*",
+    "typescript": "^5.7.3"
+  }
+}

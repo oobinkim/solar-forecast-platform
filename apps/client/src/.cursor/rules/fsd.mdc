@@ -1,0 +1,11 @@
+---
+description: FSD 아키텍처 및 @src 2세그먼트
+globs: src/**/*
+alwaysApply: false
+---
+
+# FSD 및 경로
+
+- FSD: `app → pages → widgets → features → entities → shared` (아래로만 의존).
+- 세그먼트: `api`, `model`, `ui`, `lib` (슬라이스별로 필요한 것만).
+- Path: `@src/*` 절대 경로; `@src`는 **2세그먼트까지** (예: `@src/entities`, `@src/shared`).

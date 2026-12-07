@@ -1,0 +1,48 @@
+/* Font */
+@import "pretendard/dist/web/static/pretendard.css";
+/* @import "/font/S-Core_Dream_OTF/S-Core_Dream.css"; */
+
+/* Tailwind */
+@import "tailwindcss";
+/* Design System Tokens && Components css 번들링 */
+@import "@solarteq/design-system/theme.css";
+
+/* Global styles */
+body {
+  position: relative;
+}
+
+#root {
+  min-height: 100dvh;
+}
+
+#overlay-root {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 9999;
+}
+
+#overlay-root > * {
+  pointer-events: auto;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+.S-Core {
+  font-family:
+    "S-Core",
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    "Malgun Gothic",
+    "Apple SD Gothic Neo",
+    system-ui,
+    sans-serif;
+}

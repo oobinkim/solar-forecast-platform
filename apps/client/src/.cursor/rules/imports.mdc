@@ -1,0 +1,11 @@
+---
+description: import 순서, @src 2세그먼트, barrel
+globs: src/**/*.{ts,tsx}
+alwaysApply: false
+---
+
+# Import·Export
+
+- 순서: React → 외부 → `@src/**`(internal) → 상대. 그룹 간 빈 줄, 알파벳.
+- `@src`는 **레이어까지만** (`@src/shared` O, `@src/shared/lib` X).
+- Named export 우선. default export는 **페이지 컴포넌트에만**. barrel: `export *`는 barrel 전용·named만 있을 때만.

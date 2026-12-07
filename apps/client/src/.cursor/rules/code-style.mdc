@@ -1,0 +1,12 @@
+---
+description: 타입, 함수, 데이터, 상태관리 요약
+globs: src/**/*.{ts,tsx}
+alwaysApply: false
+---
+
+# Code Style
+
+- 코드 영어, 문서 한국어. 변수·함수·반환 타입 명시, `any` 지양.
+- 함수: 한 목적, 20줄 이하, early return, 고차 함수. 3줄 미만은 화살표, 그 외 명명. RO-RO 권장.
+- 데이터: readonly, `as const`, 검증은 별도 유틸/클래스.
+- 상태: 서버 상태 → TanStack Query, 클라이언트 → Zustand.

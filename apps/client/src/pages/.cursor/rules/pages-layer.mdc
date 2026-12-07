@@ -1,0 +1,10 @@
+---
+description: pages 레이어 위젯·기능 조합
+globs: src/pages/**/*
+alwaysApply: false
+---
+
+# pages
+
+- **의존:** `widgets`, `features`, `entities`, `shared`.
+- **역할:** 경로별 페이지 컴포넌트만. widgets/features 조합, default export 허용.

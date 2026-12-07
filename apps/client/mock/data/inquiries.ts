@@ -1,0 +1,86 @@
+import type {
+  INQUIRY_REQUEST,
+  INQUIRY_RESPONSE_ITEM,
+  INQUIRY_RESPONSE_LIST,
+} from "../type";
+
+const inquiryRequest: INQUIRY_REQUEST = {
+  so_inquiry_type: "SELF_CONSUMPTION",
+  so_business_name: "솔라텍 주식회사",
+  so_user_name: "홍길동",
+  so_password: "P@ssw0rd123!",
+  so_user_phone: "01012345678",
+  so_user_email: "hong.gildong@solarteq.co.kr",
+  so_user_zip_code: "14345",
+  so_user_address1: "경기도 광명시 양지로 21 (일직동)",
+  so_user_address2: "T타워 9층, 솔라테크",
+  so_inquiry_content: "자가소비 태양광 설치 가능 여부 문의드립니다.",
+  so_created_at: new Date(),
+  so_updated_at: new Date(),
+};
+
+const inquiryResponseList: INQUIRY_RESPONSE_LIST = [
+  {
+    so_inquiry_id: "S00001",
+    so_inquiry_type: "SELF_CONSUMPTION",
+    so_business_name: "솔라텍 주식회사",
+    so_user_name: "홍길동",
+    so_password: "P@ssw0rd123!",
+    so_user_phone: "01012345678",
+    so_user_email: "gdh@solarteq.co.kr",
+    so_user_zip_code: "14345",
+    so_user_address1: "경기도 광명시 양지로 21 (일직동)",
+    so_user_address2: "T타워 9층, 솔라테크",
+    so_inquiry_content: "자가소비 태양광 설치 가능 여부 문의드립니다.",
+    so_created_at: "2025-12-30T06:22:37.531Z",
+    so_updated_at: "2025-12-30T06:22:37.531Z",
+  },
+  {
+    so_inquiry_id: "S00002",
+    so_inquiry_type: "POWER_GEN",
+    so_business_name: "그린에너지 주식회사",
+    so_user_name: "김영희",
+    so_password: "Test1234!",
+    so_user_phone: "01098765432",
+    so_user_email: "younghee.kim@greenenergy.co.kr",
+    so_user_zip_code: "06236",
+    so_user_address1: "서울특별시 강남구 테헤란로 123",
+    so_user_address2: "그린타워 8층",
+    so_inquiry_content: "태양광 렌탈 비용과 계약 조건 문의합니다.",
+    so_created_at: "2025-12-29T02:15:10.120Z",
+    so_updated_at: "2025-12-29T02:15:10.120Z",
+  },
+  {
+    so_inquiry_id: "S00003",
+    so_inquiry_type: "POWER_GEN",
+    so_business_name: "에코파워",
+    so_user_name: "이철수",
+    so_password: "EcoPower99!",
+    so_user_phone: "01055556666",
+    so_user_email: "cs.lee@ecopower.co.kr",
+    so_user_zip_code: "48058",
+    so_user_address1: "부산광역시 해운대구 센텀중앙로 97",
+    so_user_address2: "센텀스카이비즈 B동 12층",
+    so_inquiry_content: "ESS 연계 태양광 구축 상담 요청드립니다.",
+    so_created_at: "2025-12-28T09:42:55.876Z",
+    so_updated_at: "2025-12-28T09:42:55.876Z",
+  },
+];
+
+const inquiryResponseItem: INQUIRY_RESPONSE_ITEM = {
+  so_inquiry_id: "S00001",
+  so_inquiry_type: "SELF_CONSUMPTION",
+  so_business_name: "솔라텍 주식회사",
+  so_user_name: "홍길동",
+  so_password: "P@ssw0rd123!",
+  so_user_phone: "01012345678",
+  so_user_email: "hong.gildong@solarteq.co.kr",
+  so_user_zip_code: "14345",
+  so_user_address1: "경기도 광명시 양지로 21 (일직동)",
+  so_user_address2: "T타워 9층, 솔라테크",
+  so_inquiry_content: "자가소비 태양광 설치 가능 여부 문의드립니다.",
+  so_created_at: "2025-12-30T06:22:37.531Z",
+  so_updated_at: "2025-12-30T06:22:37.531Z",
+};
+
+export { inquiryRequest, inquiryResponseList, inquiryResponseItem };

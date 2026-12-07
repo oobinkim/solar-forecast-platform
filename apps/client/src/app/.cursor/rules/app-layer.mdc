@@ -1,0 +1,10 @@
+---
+description: app 레이어 라우팅·레이아웃·프로바이더
+globs: src/app/**/*
+alwaysApply: false
+---
+
+# app
+
+- **의존:** `pages`, `shared` 및 필요한 `entities`(authLoader 등). `widgets`, `features`는 가능하면 pages 통해 간접 사용.
+- **역할:** 라우터, 레이아웃(Blank, Lang, Main), `langLoader` 등. 앱 부트스트랩·프로바이더.

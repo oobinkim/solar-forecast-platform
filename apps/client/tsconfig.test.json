@@ -1,0 +1,15 @@
+{
+  "extends": "./tsconfig.app.json",
+  "include": ["src", "tests"],
+  "compilerOptions": {
+    "noEmit": true,
+    "paths": {
+      "@src/*": ["src/*"],
+      "@public/*": ["public/*"],
+      "@mocks": ["mock"],
+      "@mocks/*": ["mock/*"],
+      "@shared-test": ["src/shared/lib/test"],
+      "@shared-test/*": ["src/shared/lib/test/*"]
+    }
+  }
+}

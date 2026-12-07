@@ -1,0 +1,11 @@
+---
+description: widgets 레이어 의존성·세그먼트
+globs: src/widgets/**/*
+alwaysApply: false
+---
+
+# widgets
+
+- **의존:** `features`, `entities`, `shared`. `app`, `pages` 금지.
+- **세그먼트:** `ui` 중심, 필요 시 `model`/`lib`.
+- **역할:** 여러 features를 묶은 복합 UI(지도, 견적 요약, 견적서, 네비게이션, 스플래시 등).

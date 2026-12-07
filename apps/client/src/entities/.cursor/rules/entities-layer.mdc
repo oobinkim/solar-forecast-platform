@@ -1,0 +1,11 @@
+---
+description: entities 레이어 의존성·세그먼트
+globs: src/entities/**/*
+alwaysApply: false
+---
+
+# entities
+
+- **의존:** `shared`만 import. `app`, `pages`, `widgets`, `features` 금지.
+- **세그먼트:** `model`(타입, Zustand), `api`, `lib`. `ui` 없음.
+- **역할:** 비즈니스 엔티티(인증, 견적 등). 타입·스토어·API·로더만.

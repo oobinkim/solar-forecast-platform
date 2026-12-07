@@ -1,0 +1,21 @@
+{
+  "welcome": "Welcome",
+  "greeting": "Hello, %{name}",
+  "loading": "Loading...",
+  "error": "An error occurred",
+  "retry": "Retry",
+  "cancel": "Cancel",
+  "confirm": "Confirm",
+  "save": "Save",
+  "delete": "Delete",
+  "edit": "Edit",
+  "close": "Close",
+  "goBack": "Go Back",
+  "goHome": "Go Home",
+  "pages": {
+    "home": "Home Page",
+    "about": "About Page",
+    "design-system": "Design System",
+    "modal-demo": "Modal Demo"
+  }
+}

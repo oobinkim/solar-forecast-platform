@@ -1,0 +1,21 @@
+{
+  "welcome": "환영합니다",
+  "greeting": "안녕하세요, %{name}님",
+  "loading": "로딩 중...",
+  "error": "오류가 발생했습니다",
+  "retry": "다시 시도",
+  "cancel": "취소",
+  "confirm": "확인",
+  "save": "저장",
+  "delete": "삭제",
+  "edit": "수정",
+  "close": "닫기",
+  "goBack": "뒤로 가기",
+  "goHome": "홈으로 가기",
+  "pages": {
+    "home": "홈 페이지",
+    "about": "소개 페이지",
+    "design-system": "디자인 시스템",
+    "modal-demo": "모달 데모"
+  }
+}

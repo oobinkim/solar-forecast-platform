@@ -1,0 +1,35 @@
+node_modules
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# 빌드 결과물
+dist
+
+# 테스트
+coverage
+.nyc_output
+
+# 개발 도구
+.vscode
+.idea
+
+# Git
+.git
+.gitignore
+
+# 환경 변수
+.env.local
+.env.*.local
+
+# 로그
+logs
+*.log
+
+# 기타
+.DS_Store
+Thumbs.db
+
+# design-system은 포함해야 함
+!design-system

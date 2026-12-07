@@ -1,0 +1,10 @@
+{
+  "name": "@solar/config",
+  "version": "0.0.1",
+  "private": true,
+  "exports": {
+    "./tsconfig": "./tsconfig.base.json",
+    "./prettier": "./prettier.config.js",
+    "./eslint": "./eslint.config.js"
+  }
+}

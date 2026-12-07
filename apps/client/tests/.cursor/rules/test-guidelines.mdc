@@ -1,0 +1,12 @@
+---
+description: Vitest, Testing Library, data-testid, describe/it/expect
+globs: "**/*.test.{ts,tsx}"
+alwaysApply: false
+---
+
+# Test
+
+- 파일명: `*.test.ts`, `*.test.tsx`.
+- React: Testing Library + Vitest. 루트 요소에 `data-testid={ComponentName}`.
+- 기본: 렌더링 + 스냅샷. 유틸: 정상 + 엣지. `describe` / `it` / `expect`.
+- `@src/shared`의 `render`, `server`, `setup` 등 활용.

@@ -1,0 +1,11 @@
+---
+description: shared 레이어 의존성·세그먼트
+globs: src/shared/**/*
+alwaysApply: false
+---
+
+# shared
+
+- **의존:** 외부 패키지, `@public`, `@mocks`만. **다른 FSD 레이어 import 금지.**
+- **세그먼트:** `lib`, `ui`, `types`. `api`는 공통 API 클라이언트(ky 등)만.
+- **역할:** 공통 API, i18n, 라우팅, UI 프리미티브, 테스트 유틸.

@@ -1,0 +1,11 @@
+---
+description: features 레이어 의존성·세그먼트
+globs: src/features/**/*
+alwaysApply: false
+---
+
+# features
+
+- **의존:** `entities`, `shared`만. `app`, `pages`, `widgets` 금지.
+- **세그먼트:** `api`, `model`, `ui`, `lib` (필요 시).
+- **역할:** 사용자 시나리오(폼, 맵 그리기, 견적서 PDF 등). `use*` 훅, 폼/UI, API 호출.
